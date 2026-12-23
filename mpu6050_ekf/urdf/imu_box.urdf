@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<robot name="imu_box">
+  <link name="imu_link">
+    <visual>
+      <geometry><box size="0.10 0.20 0.03"/></geometry>
+      <material name="blue"><color rgba="0.1 0.4 0.9 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0.09 0 0" rpy="0 1.5707963 0"/>
+      <geometry><cylinder radius="0.006" length="0.18"/></geometry>
+      <material name="x_red"><color rgba="1 0.12 0.02 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.09 0" rpy="-1.5707963 0 0"/>
+      <geometry><cylinder radius="0.006" length="0.18"/></geometry>
+      <material name="y_green"><color rgba="0.12 0.95 0.04 1"/></material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.09"/>
+      <geometry><cylinder radius="0.006" length="0.18"/></geometry>
+      <material name="z_blue"><color rgba="0.08 0.4 1 1"/></material>
+    </visual>
+  </link>
+</robot>
